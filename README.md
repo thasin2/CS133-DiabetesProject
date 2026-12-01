@@ -30,4 +30,6 @@ Using the Behavioral Risk Factor Surveillance System dataset from Kaggle, that p
    Make histograms, bar plots, box and whisker plots, scatter plots to get a general understanding of data.
    Use seaborn to make more narrow and specialized plots, particularly, heatmaps, density graphs, pie charts, etc.
 
-Look inside project_components for the dataset, notebook, and visualizations. 
+Look inside project_components and visualizations folders for the dataset, notebook, and visualizations. 
+
+Also, the notebook references 2015.csv, but this file is too large to add to the GitHub. Please go to the link in the notebook, and download the datasets, and then keep the 2015 in the folder you run the Jupyter notebook in.
