@@ -30,5 +30,4 @@ Using the Behavioral Risk Factor Surveillance System dataset from Kaggle, that p
    Make histograms, bar plots, box and whisker plots, scatter plots to get a general understanding of data.
    Use seaborn to make more narrow and specialized plots, particularly, heatmaps, density graphs, pie charts, etc.
 
-
-Note - more specialized plot types and data analysis techniques will become more clear as I begin to work on the data (will correlate with the project deadlines provided in class). 
+Look inside project_components for the dataset, notebook, and visualizations. 
